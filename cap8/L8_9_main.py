@@ -1,4 +1,4 @@
-from L7_8_modulo import *
+from L8_8_modulo import *
 
 def main():
     #richiamo le funzioni del modulo
